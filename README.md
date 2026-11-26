@@ -1,4 +1,4 @@
-# sunsetmixing-com
+# Sunset Mixing
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,106 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-sunsetmixing-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://sunsetmixing.com/
+Sunset Mixing provides an online audio mixing and stem mastering service for macOS. Users can audition a 30‑second preview directly in the browser, then mix stems and master full tracks with the Sunset application, available for a one‑time purchase of $25. The platform emphasizes a seamless, upload‑free workflow for musicians and producers seeking high‑quality mastering without complex setups.
+
+**Areas:** Audio · Mixing · Mastering · macOS · SaaS · Company
+
+## Sunset Mixing on APIs.io
+
+Everything profiled for Sunset Mixing is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sunsetmixing-com/](https://apis.io/providers/sunsetmixing-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Sunset Mixing Agent API](https://apis.io/apis/sunsetmixing-com/sunsetmixing-com-agent-api/) — The Agent API from Sunset Mixing — 13 operation(s) for agent.
+- [Sunset Mixing MCP API](https://apis.io/apis/sunsetmixing-com/sunsetmixing-com-mcp-api/) — The Mcp API from Sunset Mixing — 1 operation(s) for mcp.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sunset Mixing Agentic Access](https://apis.io/agentic-access/sunsetmixing-com/sunsetmixing-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sunset Mixing API Rules](https://apis.io/rules/sunsetmixing-com/sunsetmixing-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sunset Mixing Authentication](https://apis.io/security/sunsetmixing-com/sunsetmixing-com-authentication/)
+- [Sunset Mixing Domain Security](https://apis.io/security/sunsetmixing-com/sunsetmixing-com-domain-security/)
+- [Sunset Mixing Vulnerability Disclosure](https://apis.io/security/sunsetmixing-com/sunsetmixing-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://sunsetmixing.com/)
+- [Documentation](https://sunsetmixing.com/developers/)
+- [Support](https://sunsetmixing.com/support/)
+- [Security](https://sunsetmixing.com/privacy)
+- [Terms of service](https://sunsetmixing.com/terms/)
+- [Privacy policy](https://policies.google.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 38.0** — thin · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 36.8 |
+| Contract governance | 65.5 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 32.6 |
+| Access clarity | 21.1 |
+
+**Agent readiness 48.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | self |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sunsetmixing-com/](https://apis.io/providers/sunsetmixing-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sunset Mixing: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sunsetmixing-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
